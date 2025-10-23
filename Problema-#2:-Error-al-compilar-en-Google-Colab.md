@@ -1,4 +1,3 @@
-**Problema #2: Error al compilar en Google Colab**
 **Observación**
 
 Al intentar compilar el mismo código en Google Colab (punto 4 del trabajo), el entorno arrojaba errores como invalid command, y no generaba ni el archivo objeto ni el ejecutable.
