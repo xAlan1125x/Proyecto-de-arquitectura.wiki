@@ -1,4 +1,3 @@
-**Problema #1: El programa no muestra resultado**
 **Observación**
 
 Al ejecutar el código en Turbo Assembler, observamos que no mostraba ningún resultado visible.
