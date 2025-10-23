@@ -22,10 +22,15 @@ Se propuso modificar las instrucciones y registros para adecuarlos a una arquite
 Por ejemplo:
 
 **Instrucción original | Reemplazo compatible**
+
 .MODEL SMALL           | section .data / .text
+
 AH = 09h (write)       | rax = 1
+
 AH = 4Ch (exit)        | rax = 60
+
 AX, CX, DX             | RAX, RCX, RDX
+
 
 **Resultado**
 
